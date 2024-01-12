@@ -29,3 +29,21 @@ footer{
 }
 }
 ```
+
+# Media qeuries dekstop version
+
+```CSS
+* desktop versie */
+
+@media (min-width:1080px){
+   .cards{
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+   }
+   /* footer */
+   footer{
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+   }
+}
+``` 
