@@ -1,5 +1,12 @@
 
 # Media Qeuries Tablet version
+
+## toelichting Mediaqeuries
+
+Ik heb de Nav een display block gegeven, dit is omdat ik eerder display none had gedaan, omdat ik een hamburger menu wilden hebben op mobile version. En door de block zie je hem nu wel weer.
+
+De cards heb ik met Grid gedaan, de cards staan nu in tweetallen onder elkaar, zelfde heb ik gedaan met de footer.
+
 ```CSS
 @media (min-width:640px){
 nav ul{
@@ -31,6 +38,10 @@ footer{
 ```
 
 # Media qeuries dekstop version
+
+## toelichting media qeuries
+
+De cards staan nu in een 3/2 formatie onder elkaar i.p.v. in een 2/2/1 formatie. Ook de footer is wat anders, de footer columns staan nu allemaal naast elkaar
 
 ```CSS
 * desktop versie */
