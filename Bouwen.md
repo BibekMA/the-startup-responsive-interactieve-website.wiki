@@ -1,8 +1,6 @@
-# tablet version
 
-```
-* Media Qeuries */
-
+# Media Qeuries Tablet version
+```CSS
 @media (min-width:640px){
 nav ul{
    display: block;
