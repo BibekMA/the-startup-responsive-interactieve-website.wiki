@@ -65,5 +65,6 @@ Mijn micro interactie gaat een scroll down button worden. Zodra je op de button 
 
 ## Wire-flow micro interaction
 
-<img width="571" alt="Scherm­afbeelding 2024-01-10 om 11 09 11" src="https://github.com/BibekMA/the-startup-responsive-interactieve-website/assets/144009662/68c9abcd-62e2-4dab-aafd-ff24e394920e">
+![20240115_103738](https://github.com/BibekMA/the-startup-responsive-interactieve-website/assets/144009662/699b2ca7-6640-490e-ba74-469f84566d30)
+
 
