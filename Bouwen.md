@@ -59,12 +59,6 @@ De cards staan nu in een 3/2 formatie onder elkaar i.p.v. in een 2/2/1 formatie.
 }
 ``` 
 
-# Micro interactie 
 
-Mijn micro interactie gaat een scroll down button worden. Zodra je op de button klikt ('zie onze werkwijze' button) Dan wordt je naar beneden gestuurd (met een scroll) waar alle fases staan.
-
-## Wire-flow micro interaction
-
-![20240115_103738](https://github.com/BibekMA/the-startup-responsive-interactieve-website/assets/144009662/699b2ca7-6640-490e-ba74-469f84566d30)
 
 
