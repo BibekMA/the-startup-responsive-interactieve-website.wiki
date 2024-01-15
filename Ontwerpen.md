@@ -10,4 +10,7 @@ Mijn micro interactie gaat een scroll down button worden. Zodra je op de button 
 
 ## Wire-flow micro interaction
 
-![20240115_103738](https://github.com/BibekMA/the-startup-responsive-interactieve-website/assets/144009662/699b2ca7-6640-490e-ba74-469f84566d30)
+![20240115_110311](https://github.com/BibekMA/the-startup-responsive-interactieve-website/assets/144009662/f14774bf-71da-4b03-9dd6-98688b0bb718)
+
+![Wireflow sprint 6](https://github.com/BibekMA/the-startup-responsive-interactieve-website/assets/144009662/6a98cf04-9f9f-4cda-9bef-6f690b5839f0)
+
