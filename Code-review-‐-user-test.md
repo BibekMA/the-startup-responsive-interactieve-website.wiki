@@ -48,7 +48,7 @@ https://github.com/J3SS3HVA/the-startup-responsive-interactieve-website/issues/1
 https://github.com/J3SS3HVA/the-startup-responsive-interactieve-website/issues/17
 https://github.com/J3SS3HVA/the-startup-responsive-interactieve-website/issues/16
 
-
+## user test feedback van Jesse: De taken zijn heel duidelijk en de scenario ook. toch voor de burger menu raad ik aan door de text menu eronder te zetten.
 
 -----------------
 
