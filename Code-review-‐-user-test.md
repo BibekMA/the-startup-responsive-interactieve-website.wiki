@@ -1,7 +1,14 @@
 #user test 
 
-##Yujin 
-- 
+## Jason
+
+https://github.com/Jason2426/the-startup-responsive-interactieve-website/issues/9
+https://github.com/Jason2426/the-startup-responsive-interactieve-website/issues/9
+
+## Yujin 
+
+https://github.com/yujing-student/the-startup-responsive-interactieve-website/issues/7
+https://github.com/yujing-student/the-startup-responsive-interactieve-website/issues/7
 
 ## Jesse 
 alle issues die ik heb geschreven voor 
