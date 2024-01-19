@@ -14,9 +14,21 @@ Je bent bekend op de Van-Ons pagina en wilt er snel doorheen navigeren. Je wilt 
 
 Je bent op de van ons website en weet precies wat je moet doen, je scroll naar beneden voor de fases en je kunt ook meteen inloggen als je wilt. als je inlog kom je op het klanten portaal
 
+### alle reviews
+
 ## Yujin review 
 
 Zo vond de site duidelijk en kon alles vinden, 
+
+## Zainab
+
+duidelijk kon vinden kon alleen niet terug 
+
+## 
+
+
+
+
 
 
 
