@@ -16,7 +16,7 @@ Je bent bekend op de Van-Ons pagina en wilt er snel doorheen navigeren. Je wilt 
 
 Je bent op de van ons website en weet precies wat je moet doen, je scroll naar beneden voor de fases en je kunt ook meteen inloggen als je wilt. als je inlog kom je op het klanten portaal
 
-#### alle reviews van de user test
+## Resultaat van de user test
 
 ##### Yujin review 
 
@@ -28,7 +28,7 @@ duidelijk kon vinden kon alleen niet terug
 
 ## De validation test
 
-Hieronder zie je alle issues die ik heb ingeschoten
+Hieronder staan alle issues die ik heb geschoten 
 
 ## Jason
 
@@ -47,6 +47,11 @@ https://github.com/J3SS3HVA/the-startup-responsive-interactieve-website/issues/1
 https://github.com/J3SS3HVA/the-startup-responsive-interactieve-website/issues/18
 https://github.com/J3SS3HVA/the-startup-responsive-interactieve-website/issues/17
 https://github.com/J3SS3HVA/the-startup-responsive-interactieve-website/issues/16
+
+
+
+-----------------
+
 
 # User test review
 Ik heb een user test gedaan met Kaan, we hebben naar elkaar website gekeken en elkaar tips en tops gegeven. De media qeuries gingen bij ons bijde wel goed.
