@@ -35,6 +35,11 @@ Jesse kon de klanten portaal snel al vinden, hij zag dat er een fout was in de m
 ## De validation test
 
 Hieronder staan alle issues die ik heb geschoten bij anderen met betrekking to de validation test
+
+## Lesley
+
+Lesley had geen errors dus heb hem een aantal tops gegeven
+
  
 ## Jason
 
