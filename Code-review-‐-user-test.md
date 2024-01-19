@@ -16,15 +16,19 @@ Je bent bekend op de Van-Ons pagina en wilt er snel doorheen navigeren. Je wilt 
 
 Je bent op de van ons website en weet precies wat je moet doen, je scroll naar beneden voor de fases en je kunt ook meteen inloggen als je wilt. als je inlog kom je op het klanten portaal
 
-### alle reviews
+#### alle reviews van de user test
 
-## Yujin review 
+##### Yujin review 
 
 Zo vond de site duidelijk en kon alles vinden, 
 
-## Zainab
+##### Zainab
 
 duidelijk kon vinden kon alleen niet terug 
+
+## De validation test
+
+Hieronder zie je alle issues die ik heb ingeschoten
 
 ## Jason
 
