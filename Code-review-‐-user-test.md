@@ -26,7 +26,7 @@ Yujin vond de websites duidelijk en wist waar ze naartoe moet. Er was een lichtt
 
 Zainab kon alles vinden, alleen toen ze kwam bij de klantenportaal wist ze niet hoe je terugkwam in het hoofdmenu. Ook was er een kleine fout met de responsivnes in de mobile version 
 
-#### Jesse
+##### Jesse
 
 Jesse kon de klanten portaal snel al vinden, hij zag dat er een fout was in de mobile first versie dus dat kan ik nog verbeteren. De burgermenu had hij ook al snel gevonden en werkte goed, wel kreeg ik een tip, met hoe ik de burger mvg met : : after in de menu kon krijgen, hierover heb ik ook al een issues ontvangen
 
