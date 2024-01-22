@@ -1,3 +1,12 @@
+# issues toelichting 
+
+Ik had een aantal issues, een deel ervan was van de validation test, en ik kreeg ook nog feedback over design van mijn site.
+
+In mijn html had ik een aantal keer <br> gebruikt, Jesse liet mij weten dat het gebruiken van <br> vaak niet aangeraden word. Ik heb dan ook de br weg gehaald en flex gebruikt. 
+Ik had ook een aantal keer een button met een anker erin. Ik ging googlen en kijken wat ik hierover kon vinden, en ik zag dat het beter was om de button te wrappen met een A, i.p.v de button over de <a>. Uiteindelijk heb ik dat ook gedaan. 
+
+de overige issues gingen vooral over kleine stijltips in css en niet perse over HTML
+
 
 # validation test
 
