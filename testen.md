@@ -36,10 +36,6 @@ In mijn desktop versie had ik niet heel veel problemen en daarom ook een score v
 
 <img width="475" alt="Scherm­afbeelding 2024-01-25 om 19 44 24" src="https://github.com/BibekMA/the-startup-responsive-interactieve-website/assets/144009662/38cbfa89-8e72-4b16-9e3f-98e2eb0e5c78">
 
-
-
-# validation test 
-
 # handmatige test 
 
 ## Tab test 
