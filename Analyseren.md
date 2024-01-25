@@ -1,6 +1,6 @@
 # Opdracht
 
-In deze sprint hebben we als opdracht gekregen om een nieuwe website te creëren voor een opdrachtgever. De website moet responsive zijn en er moet een interactie plaats vinden. We gaan dus aan de slag met HTML CSS en JS. Ik heb als opdrachtgever: Van Ons. In de briefing/debriefing staat meer over de opdrachtgever. 
+In deze sprint hebben we als opdracht gekregen om een nieuwe website te creëren voor een opdrachtgever. De website moet responsive zijn en er moet een interactie plaats vinden. We gaan dus aan de slag met HTML CSS en JS. Ik heb als opdrachtgever: Van Ons. In de briefing/debriefing staat meer over de opdrachtgever. Ook bouwen we nu mobile first 
 
 # Briefing
 
