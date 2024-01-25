@@ -1,4 +1,55 @@
 
+# CSS custom properties
+
+## toelichting custom properties
+
+Van onze opdracht gever hadden wij een huisstijl gekregen en daarin stonden ook de kleuren die werden gebruikt, die heb ik voordat ik begon met bouwen eigenlijk meteen in de root gezet. 
+
+Ik had de custom properties niet gebruikt voor de font-size en family etcetera dus voor de volgende keer kan ik dat nu ook gaan doen.
+
+```CSS
+:root {
+  /* colors for typography */
+  --zwart---: #000;
+  --wit---: #fff;
+  /* secundary colors */
+  --blauw---: #003cfb;
+  --groen---: #02c758;
+  --rood---: rgb(231, 70, 30);
+  /* tertaire colors */
+  --blauw-accenet--: #001863;
+  --groen-accent--: rgb(0, 143, 63);
+  --red-accent--: #670002;
+  /* Fonts */
+}
+```
+
+### voorbeelden custom properties 
+
+```CSS
+button:hover {
+  background: var(--groen-accent--);
+  color: var(--wit---);
+  cursor: pointer;
+}
+
+.bekijk-fases {
+  text-decoration: none;
+  color: var(--wit---);
+}
+
+.onze-team div:nth-child(4) img:hover {
+  box-shadow: 0 7px 14px var(--zwart---);
+}
+
+
+```
+
+
+
+
+
+
 # Media Qeuries Tablet version
 
 ## toelichting Mediaqeuries
