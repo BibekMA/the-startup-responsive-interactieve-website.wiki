@@ -10,7 +10,17 @@ Voor dat we beginnen aan de Briefing hebben we als eerst een mind map gemaakt me
 
 # Debriefing 
 
-De debriefing hebben we gezamenlijk geschreven en opgestuurd
+## De debriefing hebben we gezamenlijk geschreven en opgestuurd
 
 [Debriefing - Van Ons.pdf](https://github.com/BibekMA/the-startup-responsive-interactieve-website/files/13886200/Debriefing.-.Van.Ons.pdf)
+
+# Tools 
+
+## Huisstijl-gids
+
+Van de opdracht geven "Van Ons" hebben we een aantal dingen gekregen waaronder de huisstijl gids. In de huisstijl gids stond alles wat we nodig hadden. Icons, Kleuren, Font-icons, Font-family en nog paar extra images/logos/figures. Dit is erg fijn want we hoeven ons bijvoorbeeld geen zorgen te maken over welke img's we gebruiken want die hebben we al gekregen, dit is bij onze huidige opdrachtgever niet het geval en je merkt wel echt dat een hijsstijl gids best belangrijk is.
+
+## briefing 
+
+We hadden zelf een briefing/debriefing geschreven, die waren ook allebei goedgekeurd. De opdrachtgever had zelf ook een briefing gemaakt en daar hadden we ook goed gebruik van kunnen maken. Hierin stond netjes en nauwkeurig uitgelegd wat er allemaal op de site moest komen. 
 
