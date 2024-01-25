@@ -10,8 +10,7 @@ Voor dat we beginnen aan de Briefing hebben we als eerst een mind map gemaakt me
 
 # Debriefing 
 
-## De debriefing hebben we gezamenlijk geschreven en opgestuurd
-
+De debriefing hebben we gezamenlijk geschreven en opgestuurd
 [Debriefing - Van Ons.pdf](https://github.com/BibekMA/the-startup-responsive-interactieve-website/files/13886200/Debriefing.-.Van.Ons.pdf)
 
 # Tools 
