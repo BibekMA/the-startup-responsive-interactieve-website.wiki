@@ -1,3 +1,39 @@
+# semantisch HTML 
+
+## toelichting semantisch HTML 
+
+Ik ben nog niet zo goed met mooi semantisch html schrijven. In deze sprint was dat ook al best lastig omdat we niet heel veel tijd hadden voor de opdracht, waardoor ik een beetje gehaast, slordig html geschreven heb. Toch ik heb het als nog een beetje geprobeerd.
+
+In de voorbeeld zie je dat ik een main heb met daarin in een section. In de section staat ook een h1 element, ik had begrepen dat sections eigenlijk alleen maar worden gebruikt als er een H element in zit, andere momenten wordt die niet gebruikt? In het voorbeeld zie je hoe ik het heb gedaan 
+
+### voorbeelden semantisch HTML
+
+```HTML
+<main>
+
+      <section class="landing-page">
+        <h1>
+          geïnteresseerd in website gemaakt door proffesionele webdevelopers en
+          designers?
+        </h1>
+        <p>
+          Wij zijn al jaren bezig met het ontwikkelen en designen van websites
+          voor onze clienten, benieuwd naar hoe wij aan de slag gaan?<br />
+          Heeft u al een lopende project, dan kunt u inloggen en uw voortgang
+          controleren en bijhouden <br />
+        </p>
+        <div class="button-container">
+          <a href="login.html">
+            <button>Aanmelden</button>
+          </a>
+          <a class="bekijk-fases" href="login.html"
+            >Inloggen
+            <button>Inloggen</button>
+          </a>
+        </div>
+      </section>
+
+```
 
 # CSS custom properties
 
