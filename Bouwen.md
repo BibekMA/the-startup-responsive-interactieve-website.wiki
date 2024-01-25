@@ -1,3 +1,34 @@
+# JS interactie 
+
+## toelichting JS
+
+Ik heb als interactie een hamburger menu gemaakt, ik was van plan om iets met scroll events te doen maar aangezien we niet heel veel tijd hadden heb ik het nog redelijk simpel gehouden, want scroll events vond ik nog net wat te uitdagend. De hamburger menu heb ik gemaakt volgens het drie stappenplan. Als heb ik de Qeury selectors alles geselecteerd. vervolgens de event listeners toegevoegd en als laatst daarmee de classist getoggled 
+
+in mijn CSS zie je de active element dat ik had geselecteerd met JS
+
+### JS interactie
+
+```JS
+const hamburger = document.querySelector(".hamburger");
+const navMenu = document.querySelector(".nav-menu");
+
+hamburger.addEventListener("click", () => {
+  navMenu.classList.toggle("active");
+});
+```
+```CSS
+.nav-menu.active {
+  left: 0;
+  background: var(--blauw---);
+  width: 100%;
+  height: 13em;
+  text-align: center;
+  padding-top: 2em;
+  color: white;
+  list-style: none;
+}
+```
+
 # semantisch HTML 
 
 ## toelichting semantisch HTML 
