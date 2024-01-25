@@ -22,5 +22,9 @@ Van de opdracht geven "Van Ons" hebben we een aantal dingen gekregen waaronder d
 
 ## briefing 
 
-We hadden zelf een briefing/debriefing geschreven, die waren ook allebei goedgekeurd. De opdrachtgever had zelf ook een briefing gemaakt en daar hadden we ook goed gebruik van kunnen maken. Hierin stond netjes en nauwkeurig uitgelegd wat er allemaal op de site moest komen. 
+We hadden zelf een briefing/debriefing geschreven, die waren ook allebei goedgekeurd. De opdrachtgever had zelf ook een briefing gemaakt en daar hadden we ook goed gebruik van kunnen maken. Hierin stond netjes en nauwkeurig uitgelegd wat er allemaal op de site moest komen.
+
+## Powerpoint
+
+Ook was er een powerpoint met alle informatie over de opdrachtgever "van ons". Hierin stond de hele geschiedenis van het bedrijf uitgelegd, en wat ze allemaal in het heden doen.  
 
