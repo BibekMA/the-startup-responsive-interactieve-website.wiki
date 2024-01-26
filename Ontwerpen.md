@@ -46,5 +46,6 @@ Ik kon geen Progressive disclosure vinden op mijn site.
 
 ![20240126_164135](https://github.com/BibekMA/the-startup-responsive-interactieve-website/assets/144009662/b8878d7b-62f9-4a8d-88c6-fcfcbc9cbf27)
 
+![20240126_164153](https://github.com/BibekMA/the-startup-responsive-interactieve-website/assets/144009662/c0e76788-f1f0-44e0-8dc4-8ac755495c1f)
 
 
