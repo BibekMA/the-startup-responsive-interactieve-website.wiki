@@ -14,7 +14,13 @@ Mijn micro interactie gaat een scroll down button worden. Zodra je op de button 
 
 ## wire flow interaction 2 
 
-https://mail.google.com/mail/u/1?ui=2&ik=dd4ffb73d7&attid=0.1&permmsgid=msg-a:r-8600829675800265609&th=18d46705e9f44e8e&view=att&disp=safe&realattid=18d46702a25c3987ded3
+![20240126_164131](https://github.com/BibekMA/the-startup-responsive-interactieve-website/assets/144009662/4b212690-1fef-4325-a43c-f50f6fbe6726)
+
+![20240126_164131](https://github.com/BibekMA/the-startup-responsive-interactieve-website/assets/144009662/df4343f0-738e-4131-83b2-a191f0ca36a0)
+
+![20240126_164148](https://github.com/BibekMA/the-startup-responsive-interactieve-website/assets/144009662/1a7e47fa-0498-4ac5-8d2d-2859b4b2e5fb)
+
+![20240126_164135](https://github.com/BibekMA/the-startup-responsive-interactieve-website/assets/144009662/b8878d7b-62f9-4a8d-88c6-fcfcbc9cbf27)
 
 
 
