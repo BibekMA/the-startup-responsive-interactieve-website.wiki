@@ -66,3 +66,23 @@ https://github.com/J3SS3HVA/the-startup-responsive-interactieve-website/issues/1
 
 # User test review
 Ik heb een user test gedaan met Kaan, we hebben naar elkaar website gekeken en elkaar tips en tops gegeven. De media qeuries gingen bij ons bijde wel goed ook hebben we issues bij elkaar ingeschoten.
+
+
+# handelt respectvol naar andere 
+
+## toelichting 
+
+Ik heb een aantal issues geschreven met complimentjes
+
+## Jesse
+https://github.com/J3SS3HVA/Lifely-AI-Sprint-interactive-en-responsive-website/issues/19
+https://github.com/J3SS3HVA/Lifely-AI-Sprint-interactive-en-responsive-website/issues/18
+
+## Jason
+
+https://github.com/Jason2426/the-startup-responsive-interactieve-website/issues/10
+
+## Yujin
+
+https://github.com/yujing-student/the-startup-responsive-interactieve-website/issues/8
+
