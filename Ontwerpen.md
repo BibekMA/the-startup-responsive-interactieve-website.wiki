@@ -14,7 +14,31 @@ Mijn micro interactie gaat een scroll down button worden. Zodra je op de button 
 
 ## wire flow interaction 2 
 
-![20240126_164131](https://github.com/BibekMA/the-startup-responsive-interactieve-website/assets/144009662/4b212690-1fef-4325-a43c-f50f6fbe6726)
+## toelichting wireflow
+
+In mijn wireflow heb ik eerst de zero state geschetst en daarbij ook gelijk een kleine breakdown van de HTML. Vervolgels heb ik een tweede scherm geschetst waarbij de hamburger menu geopend is. Ook staat er uitgelegd hoe ik met left = "-100" een animatie kon maken. Als laats heb ik een scherm getekend waar je op uitkomt als je weer op de hamburger klikt. 
+
+Onderin heb ik de JS uitgelegd doormiddel van de drie stappen plan
+ - Qeuryselector 
+ - EventListener
+ - classlist toggle
+
+Omdat ik in de vorige sprint nog niet gewerkt had met feedforward etc, heb ik dat deze sprint ingehaald. Helaas kon ik niet heel veel elementen daarvan op mijn pagina vinden. Wel vond ik een feedforward met mijn hamburgermenu, die heb ik onderin toegelicht. 
+
+### feedforward 
+
+In mijn interactie is er een element met feedforward namelijk mijn hamburgermenu. Bij het klikken van de hamburger menu verschijnt er een menu.
+
+Ik had ook twee buttons op mijn site met inloggen/aanmelden maar ik weet eigenlijk niet zeker of dat ook telt als feed forward (volgensmij niet)
+
+### feedback 
+
+Ik had op mijn site zo ver ik weet geen feedback elementen.
+
+### progressive disclosure
+
+Ik kon geen Progressive disclosure vinden op mijn site.
+
 
 ![20240126_164131](https://github.com/BibekMA/the-startup-responsive-interactieve-website/assets/144009662/df4343f0-738e-4131-83b2-a191f0ca36a0)
 
