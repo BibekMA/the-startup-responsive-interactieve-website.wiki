@@ -48,8 +48,19 @@ Op de homepagina ging de test niet helemaal goed. De eerste tab zou eigenlijk in
 
 Op de inlogpagina en de development fase pagina werkte de tab wel helemaal goed. Hij begon in de nav en de tabs liepen door tot aan de footer. 
 
+# Sprint review 
 
+## hoe ging het
 
+De sprint review ging goed, we kwamen aan in het gebouw van "Van ons". Ze legden uit hoe en wat we allemaal gingen doen. We hadden uiteindelijk onze site gepresenteerd en een beetje uitgelegd hoe we hebben gewerkt. vervolgens hebben we per persoon een beetje feedback gekregen. 
+
+## resultaat
+
+Ik had op een paar punten feedback. Ik had de huisstijl iets beter kunnen toepassen. De primaire kleuren die heel vel waren had ik best vaak gebruikt waardoor de site een beetje te kleurrijk was, terwijl de "van ons" site er juist heel rustig uit zien omdat ze niet minder die primaire kleuren gebruiken
+
+Daarnaast was mijn tekst gebruik een beetje slordig/ inconsistent. Voor de volgende keer kan ik dus beter alvast custom propertie maken voor de font-size/family zodat ik dat meteen kan toepassen en het minder inconsistent is
+
+Voor de rest was mijn website wel goed responsive
 
 
 
