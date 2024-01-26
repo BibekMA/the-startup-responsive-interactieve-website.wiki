@@ -8,11 +8,13 @@ Hier staat de breakdown schets voor de mobile/desktop versie. In de breakdown st
 
 Mijn micro interactie gaat een scroll down button worden. Zodra je op de button klikt ('zie onze werkwijze' button) Dan wordt je naar beneden gestuurd (met een scroll) waar alle fases staan.
 
-## Wire-flow micro interaction
-
-![20240115_110311](https://github.com/BibekMA/the-startup-responsive-interactieve-website/assets/144009662/f14774bf-71da-4b03-9dd6-98688b0bb718)
+## Wire-flow micro interaction 1 
 
 ![Wireflow sprint 6](https://github.com/BibekMA/the-startup-responsive-interactieve-website/assets/144009662/6a98cf04-9f9f-4cda-9bef-6f690b5839f0)
+
+## wire flow interaction 2 
+
+https://mail.google.com/mail/u/1?ui=2&ik=dd4ffb73d7&attid=0.1&permmsgid=msg-a:r-8600829675800265609&th=18d46705e9f44e8e&view=att&disp=safe&realattid=18d46702a25c3987ded3
 
 
 
